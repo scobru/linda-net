@@ -1,5 +1,8 @@
 # linda-net
 
+> [!WARNING]
+> **Archived / Deprecated (2026-12-05)** — This project is no longer maintained and is kept read-only for historical reference alongside [Linda](https://github.com/scobru/linda). Active decentralized publishing and P2P hosting work has moved to the Freenet ecosystem (see [scobru.github.io](https://scobru.github.io)).
+
 Send a website the way you send a file: publish a folder, share a link, the site travels peer to peer.
 No server, no DNS, no hosting account. **It stays online only while some peer hosts it** (the author's
 terminal, or a machine running `pin`). A companion service to [Linda](https://github.com/scobru/linda), built on the same Holepunch
